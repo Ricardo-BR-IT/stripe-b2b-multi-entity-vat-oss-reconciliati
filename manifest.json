@@ -1,0 +1,27 @@
+{
+  "slug": "stripe-b2b-multi-entity-vat-oss-reconciliati",
+  "name": "Stripe B2B Multi-Entity VAT OSS Reconciliation Engine",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • Cross-Border Tax & Multi-Subsidiary Settlement",
+  "pitch_summary": "Automates multi-subsidiary Stripe Balance transactions parsing, EU VAT One-Stop Shop (OSS) threshold cross-border calculations, and local tax ID validation with mod-11 CPF/CNPJ rules to eliminate manual ledger closing errors.",
+  "price_display": "$149/mo",
+  "actions": [
+    "calculate_cross_border_vat",
+    "verify_local_tax_id",
+    "reconcile_multi_entity_payout"
+  ],
+  "sample_payload": {
+    "subsidiary_id": "sub_eu_holding_9981",
+    "stripe_balance_transaction_id": "txn_3MxyzQ82V9s7001",
+    "customer_country": "DE",
+    "customer_tax_id": "DE123456789",
+    "invoice_amount_cents": 29900,
+    "apply_reverse_charge": true
+  },
+  "scopes": [
+    "read_only",
+    "rakuten_or_stripe_tax_read",
+    "payouts_read"
+  ],
+  "payment_url": "https://buy.stripe.com/fZu4gBfIBf4Cc0s5bZ9N23P"
+}
